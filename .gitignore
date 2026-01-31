@@ -1,0 +1,11 @@
+# Compiled output
+out/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
